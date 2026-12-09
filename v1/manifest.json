@@ -1,1 +1,1 @@
-{"schema":2,"releases":[{"id":"2.2.1-101","version":221,"build":101,"targets":["os4-esp32c6-n8"],"descriptor":"/v1/releases/2.2.1-101/release.json","signature":"/v1/releases/2.2.1-101/release.sig"}]}
+{"schema":2,"releases":[{"id":"2.2.1-102","version":221,"build":102,"targets":["os4-esp32c6-n8"],"descriptor":"/v1/releases/2.2.1-102/release.json","signature":"/v1/releases/2.2.1-102/release.sig"},{"id":"2.2.1-101","version":221,"build":101,"targets":["os4-esp32c6-n8"],"descriptor":"/v1/releases/2.2.1-101/release.json","signature":"/v1/releases/2.2.1-101/release.sig"}]}
