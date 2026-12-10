@@ -1,0 +1,1 @@
+{"schema":1,"id":"2.2.1-111","version":221,"build":111,"targets":{"os4-esp32c6-n8":{"file":"/v1/releases/2.2.1-111/viridrop-2.2.1-111-esp32c6.bin32n8","size":2567072,"sha256":"7d77dd8c9e95ee670dd02dfbc1c08f5da07d842f2558bd6b60fd4a344c2060c2","min_flash":8388608}}}
